@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Goal Predictor</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+        .box {
+            text-align: center;
+            padding: 30px;
+            border: 2px solid #ccc;
+            border-radius: 12px;
+            background-color: #f9f9f9;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        #image {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        #text {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        #input, button {
+            padding: 10px;
+            font-size: 16px;
+            margin: 10px 5px;
+            width: 80%;
+            max-width: 300px;
+        }
+
+        #predict {
+            margin-top: 20px;
+            font-size: 18px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box">
+            <img id="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwHXJz-ngNB919Tn4-wqNWTajE-aLFIGSdlQsmKozRMFZmsRrRFsW3fYDm4p0aEMMdXsk&usqp=CAU" alt="Profession">
+            <p id="text">Doctor</p>
+
+            <input id="input" type="text" placeholder="Enter your name." />
+            <button onclick="startBtn()">Start</button>
+
+            <p id="predict"></p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
